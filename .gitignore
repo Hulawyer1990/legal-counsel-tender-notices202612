@@ -1,0 +1,8 @@
+# 隐私红线：原始未脱敏数据与真实脱敏映射表绝不推送
+必做1-数据闭环实操/raw/
+必做1-数据闭环实操/scripts/redaction_map.json
+
+# 系统文件
+.DS_Store
+*.pyc
+__pycache__/
